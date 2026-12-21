@@ -62,33 +62,30 @@ CarRental est une plateforme web moderne de location de voitures qui permet aux 
 
 ### Documents Principaux
 
-1. **[01-user-stories-complete.md](./01-user-stories-complete.md)** - User Stories détaillées
-2. **[02-technical-specifications.md](./02-technical-specifications.md)** - Spécifications techniques
-3. **[03-user-experience-design.md](./03-user-experience-design.md)** - Design UX et parcours client
-4. **[04-admin-interface-detailed.md](./04-admin-interface-detailed.md)** - Interface admin complète
-5. **[05-admin-navbar-dashboard.md](./05-admin-navbar-dashboard.md)** - Navigation et dashboard admin
-6. **[06-data-models.md](./06-data-models.md)** - Modèles de données TypeScript
-7. **[07-data-dictionary.md](./07-data-dictionary.md)** - Dictionnaire de données
-8. **[08-prisma-schema.md](./08-prisma-schema.md)** - Schéma Prisma complet
-9. **[09-admin-directory-structure.md](./09-admin-directory-structure.md)** - Structure du répertoire admin
-10. **[10-documentation-checklist.md](./10-documentation-checklist.md)** - Checklist de la documentation
-11. **[11-complete-documentation-review.md](./11-complete-documentation-review.md)** - Vérification complète
-12. **[12-final-readiness-assessment.md](./12-final-readiness-assessment.md)** - Évaluation finale
-13. **[13-global-architecture-overview.md](./13-global-architecture-overview.md)** - Architecture globale complète
+1. **[01-user-stories-complete.md](docs/requirements/01-user-stories-complete.md)** - User Stories détaillées
+2. **[02-technical-specifications.md](docs/specs/02-technical-specifications.md)** - Spécifications techniques
+3. **[03-user-experience-design.md](docs/design/03-user-experience-design.md)** - Design UX et parcours client
+4. **[04-admin-interface-detailed.md](docs/admin-interface/04-admin-interface-detailed.md)** - Interface admin complète
+5. **[05-admin-navbar-dashboard.md](docs/admin-interface/05-admin-navbar-dashboard.md)** - Navigation et dashboard admin
+6. **[06-data-models.md](docs/architecture/06-data-models.md)** - Modèles de données TypeScript
+7. **[07-data-dictionary.md](docs/architecture/07-data-dictionary.md)** - Dictionnaire de données
+8. **[08-prisma-schema.md](docs/architecture/08-prisma-schema.md)** - Schéma Prisma complet
+9. **[09-admin-directory-structure.md](docs/architecture/09-admin-directory-structure.md)** - Structure du répertoire admin
+10. **[10-documentation-checklist.md](docs/status/10-documentation-checklist.md)** - Checklist de la documentation
+11. **[11-complete-documentation-review.md](docs/status/11-complete-documentation-review.md)** - Vérification complète
+12. **[12-final-readiness-assessment.md](docs/status/12-final-readiness-assessment.md)** - Évaluation finale
+13. **[13-global-architecture-overview.md](docs/architecture/13-global-architecture-overview.md)** - Architecture globale complète
 
 ### Documents Spécialisés
 
-- **[14-api-reference-complete.md](./14-api-reference-complete.md)** - Référence API complète avec exemples de code
-- **[15-implementation-examples.md](./15-implementation-examples.md)** - Exemples d'implémentation complets
-- **[16-workflows-detailed.md](./16-workflows-detailed.md)** - Workflows détaillés avec diagrammes de flux
-- **[17-insurance-services-detailed.md](./17-insurance-services-detailed.md)** - Assurances et services détaillés (inspiré SIXT)
-- **[18-competitive-analysis.md](./18-competitive-analysis.md)** - Analyse comparative des sites de référence
-- **[email-troubleshooting.md](./email-troubleshooting.md)** - Guide de dépannage des emails
-- **[email-queue-explained.md](./email-queue-explained.md)** - Explication du système de queue d'emails
-- **[deployment-production.md](./deployment-production.md)** - Guide de déploiement en production avec PM2
-- **[content-strategy.md](./content-strategy.md)** - Stratégie de contenu et navigation
-- **[design-system.md](./design-system.md)** - Design system et composants UI
-- **[roadmap-projet.md](./roadmap-projet.md)** - Roadmap complète du projet
+- **[14-api-reference-complete.md](docs/reference/14-api-reference-complete.md)** - Référence API complète avec exemples de code
+- **[15-implementation-examples.md](docs/reference/15-implementation-examples.md)** - Exemples d'implémentation complets
+- **[16-workflows-detailed.md](docs/workflows/16-workflows-detailed.md)** - Workflows détaillés avec diagrammes de flux
+- **[17-insurance-services-detailed.md](docs/reference/17-insurance-services-detailed.md)** - Assurances et services détaillés (inspiré SIXT)
+- **[18-competitive-analysis.md](docs/design/18-competitive-analysis.md)** - Analyse comparative des sites de référence
+- **[content-strategy.md](docs/design/content-strategy.md)** - Stratégie de contenu et navigation
+- **[design-system.md](docs/design/design-system.md)** - Design system et composants UI
+- **[roadmap-projet.md](docs/roadmap/roadmap-projet.md)** - Roadmap complète du projet
 
 ## Fonctionnalités Clés
 
@@ -119,7 +116,7 @@ CarRental est une plateforme web moderne de location de voitures qui permet aux 
 ### Prérequis
 
 - Node.js 18+
-- MongoDB (local ou Atlas)
+- PostgreSQL (Neon, local ou cloud)
 - Redis (optionnel pour le cache)
 
 ### Installation
@@ -175,7 +172,7 @@ NEXT_PUBLIC_GOOGLE_MAPS_API_KEY="votre-google-maps-key"
 NEXT_PUBLIC_GA_ID="G-XXXXXXXXXX" # ID de mesure Google Analytics (GA4)
 ```
 
-**Important :** Si vous rencontrez l'erreur `RefererNotAllowedMapError`, consultez le guide de configuration dans `docs/google-maps-setup.md`
+**Important :** Si vous rencontrez l'erreur `RefererNotAllowedMapError`, consultez le guide de configuration dans [`docs/getting-started/google-maps-setup.md`](docs/getting-started/google-maps-setup.md)
 
 ### Démarrage
 
@@ -263,7 +260,7 @@ npx prisma migrate dev
 - **Next.js** - Optimisations automatiques
 - **Images** - Cloudinary avec transformations
 - **Cache** - Redis pour les sessions
-- **Base de données** - Index MongoDB optimisés
+- **Base de données** - Index PostgreSQL optimisés
 
 ### Métriques
 
@@ -276,7 +273,7 @@ npx prisma migrate dev
 ### Plateformes Recommandées
 
 - **Vercel** - Déploiement Next.js optimisé
-- **MongoDB Atlas** - Base de données cloud
+- **Neon** - Base de données PostgreSQL cloud
 - **Cloudinary** - CDN pour les images
 
 ### Configuration Production
