@@ -1,5 +1,5 @@
 import { PrismaClient } from "@prisma/client";
-import type { PaymentMetadata } from "./types/payment-metadata";
+import type { PaymentMetadata } from "../types/payment-metadata";
 
 const prisma = new PrismaClient();
 
